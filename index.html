@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Repeatify</title>
+        <script src="index.js"></script>
+        <link rel="stylesheet"  href="index.css" />
+    </head>
+    <body>
+        <h1>Repeatify</h1>
+        <div class="group">
+            <button onclick="authenticate()">Authenticate</button>
+            <span id="authentication">Unauthenticated</span>
+        </div>
+        <div class="space"></div>
+        <div class="group">
+            <button onclick="set('start')">Now</button>
+            <input id="start" type="number" />
+            <label for="start">Start timestamp</label>
+        </div>
+        <div class="group">
+            <button onclick="set('end')">Now</button>
+            <input id="end" type="number" />
+            <label for="end">End timestamp</label>
+        </div>
+        <div class="group">
+            <button onclick="restart()">Restart</button>
+            <input id="loop" oninput="loop()" type="checkbox">
+            <label for="loop">Loop</label>
+        </div>
+        <p onclick="clear()">
+            <span id="error"></span>
+            <span>(click to clear)</span>
+        </p>
+    </body>
+</html>
